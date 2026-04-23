@@ -5,6 +5,8 @@ public class Linea {
 	private Punto puntoA;
 	private Punto puntoB;
 	
+	//Cambio proyecto Git
+
 	public Linea (Punto puntoA, Punto puntoB) throws LineaException {
 		setPuntoA(puntoA);
 		setPuntoB(puntoB);
